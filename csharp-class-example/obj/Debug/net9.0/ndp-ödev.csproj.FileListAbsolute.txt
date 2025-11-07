@@ -1,0 +1,14 @@
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.AssemblyInfoInputs.cache
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.AssemblyInfo.cs
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.csproj.CoreCompileInputs.cache
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\bin\Debug\net9.0\ndp-ödev.exe
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\bin\Debug\net9.0\ndp-ödev.deps.json
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\bin\Debug\net9.0\ndp-ödev.runtimeconfig.json
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\bin\Debug\net9.0\ndp-ödev.dll
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\bin\Debug\net9.0\ndp-ödev.pdb
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.dll
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\refint\ndp-ödev.dll
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.pdb
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ndp-ödev.genruntimeconfig.cache
+C:\Users\Mertt\Desktop\code\c#vs-studio\ndp-ödev\obj\Debug\net9.0\ref\ndp-ödev.dll
